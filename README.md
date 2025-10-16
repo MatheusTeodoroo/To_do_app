@@ -1,3 +1,4 @@
 # to_do_app
 
-A new Flutter project.
+An quick project in flutter.
+Less than one hour to build :)
